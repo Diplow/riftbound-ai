@@ -1,0 +1,8 @@
+# Obsidian — état d'interface volatil (local, non partagé)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS / éditeur
+.DS_Store
+Thumbs.db
+desktop.ini
